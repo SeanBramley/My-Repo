@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_clean_formats",
+  "source_file": "COVID 19 Sleep Study.sas",
+  "source_blob_sha": "c24d043fad42ab7de645f31d1a4280789cebd0b8",
+  "source_commit": "83791d95c46ee525c9ec1a2095f128a13022f60b",
+  "notes": "First section of the script (PROC IMPORT, clean-up DATA step, PROC CONTENTS, PROC FORMAT, format assignment) run unmodified on 40 mock survey rows written to a temp file in place of the original CSV path."
+}

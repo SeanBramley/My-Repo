@@ -1,0 +1,47 @@
+                                                   The Jenner System             08:48 Wednesday, December 9, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.MD_NURSES         Observations          40
+                          Member Type          DATA                   Variables             16
+                          Engine               PARQUET                Indexes               0
+                          Created              12/09/2026 08:48:34    Deleted Observations  0
+                          Last Modified        12/09/2026 08:48:34    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_b0814319dad34af4b88ca10c6273b926/work/b45c5f10-9716-4e60-af45-bc00e2c06e85/md_nurses.parq
+                   uet
+Release Created    1.5.137
+Host Created       LINUX
+Inode Number       15532338
+Access Permission  rw-r--r--
+File Size (bytes)  11641
+
+
+                                       Alphabetic List of Variables and Attributes
+
+                                #    Variable           Type    Len    Format    Informat
+
+                               10    age                Char      3    $3.       $3.
+                                3    distress_sleep     Num       8              BEST32.
+                                2    finished           Num       8              BEST32.
+                                7    gad_score          Num       8              BEST32.
+                               11    gender             Char      3    $3.       $3.
+                               13    latinx             Char      3    $3.       $3.
+                                9    md                 Num       8              BEST32.
+                                6    phq_score          Num       8              BEST32.
+                                8    ptsd_score         Num       8              BEST32.
+                               14    sett_most          Char      3    $3.       $3.
+                                4    sleep_hours        Num       8              BEST32.
+                                5    sleep_severity     Num       8              BEST32.
+                                1    var1               Num       8              BEST32.
+                               12    white              Char      3    $3.       $3.
+                               16    work_redeployed    Num       8              BEST32.
+                               15    work_shifts        Num       8              BEST32.
+
