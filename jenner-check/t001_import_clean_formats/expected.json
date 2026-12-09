@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T08:48:34.122855Z",
+  "_captured_run_id": "r_b0814319dad34af4b88ca10c6273b926",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IMPORT datafile=provider out=WORK.MD_NURSES",
+    "NOTE: WORK.MD_NURSES data set was successfully created.",
+    "NOTE: Format $AGEF has been output.",
+    "NOTE: Format MDF has been output."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
